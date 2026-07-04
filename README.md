@@ -1,0 +1,1 @@
+# Sz-m-t-g-pes-Grafika-1.-h-zi-feladat
