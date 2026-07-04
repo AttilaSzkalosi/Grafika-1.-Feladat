@@ -1,0 +1,8 @@
+﻿  framework.cpp
+  Skeleton.cpp
+D:\BME\zFelev--------------------------\Grafika\1.Hazi(keretrendszer)\GrafikaHaziCsomag\Programs\Skeleton\Skeleton\framework.h(9,10): error C1083: Cannot open include file: 'stdio.h': No such file or directory
+  (compiling source file 'framework.cpp')
+  
+D:\BME\zFelev--------------------------\Grafika\1.Hazi(keretrendszer)\GrafikaHaziCsomag\Programs\Skeleton\Skeleton\framework.h(9,10): error C1083: Cannot open include file: 'stdio.h': No such file or directory
+  (compiling source file 'Skeleton.cpp')
+  
